@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; background: #f3f6fb; color: #14213d; }
+header { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 2rem; background: #14213d; color: #fff; }
+h1 { font-size: clamp(2.2rem, 8vw, 4rem); margin: 0; }
+main { max-width: 640px; margin: auto; padding: 3rem 1rem 6rem; }
+button { font: inherit; cursor: pointer; }
+header button, form button { background: #ffb703; color: #14213d; border: 0; border-radius: 6px; padding: .7rem 1.4rem; font-weight: 700; }
+:focus-visible { outline: 3px solid #2a7de1; outline-offset: 2px; }
+
+/* Scroll animation (hidden only when JS is running) */
+.card { background: #fff; border-left: 6px solid #ffb703; padding: 1.5rem; margin-bottom: 8rem; }
+.js .reveal { opacity: 0; transform: translateY(40px); transition: opacity .6s, transform .6s; }
+.js .reveal.visible { opacity: 1; transform: none; }
+
+/* Accordion */
+.item { border-bottom: 1px solid #c5cfe0; }
+.item h3 { margin: 0; }
+.question { width: 100%; display: flex; justify-content: space-between; text-align: left; background: none; border: 0; padding: 1rem .25rem; color: inherit; font-weight: 600; }
+.question::after { content: "+"; }
+.question[aria-expanded="true"]::after { content: "−"; }
+.answer { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s, visibility .3s; }
+.answer > div { overflow: hidden; }
+.item.open .answer { grid-template-rows: 1fr; visibility: visible; }
+
+/* Modal */
+dialog { border: 0; border-radius: 10px; padding: 0; width: min(90vw, 400px); }
+dialog::backdrop { background: rgb(0 0 0 / .6); }
+.modal-body { padding: 1.5rem; }
+#closeModal { float: right; background: none; border: 0; font-size: 1.6rem; }
+form { display: grid; gap: .5rem; }
+input { font: inherit; padding: .5rem; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

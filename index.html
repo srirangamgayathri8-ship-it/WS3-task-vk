@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Study Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Data Study Club</h1>
+    <p>Learn data analysis together, one small project at a time.</p>
+    <button id="openModal" type="button">Join the club</button>
+  </header>
+
+  <main>
+    <section class="card reveal">
+      <h2>Practise with real data</h2>
+      <p>Clean, explore and chart a new dataset every week.</p>
+    </section>
+    <section class="card reveal">
+      <h2>Build a portfolio</h2>
+      <p>Turn each exercise into a project you can show recruiters.</p>
+    </section>
+    <section class="card reveal">
+      <h2>Get feedback</h2>
+      <p>Share your work and improve it with other members.</p>
+    </section>
+
+    <section class="faq">
+      <h2>Questions</h2>
+
+      <div class="item">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="a1">Do I need experience?</button></h3>
+        <div class="answer" id="a1"><div><p>No. We start from the basics.</p></div></div>
+      </div>
+      <div class="item">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="a2">Which tools will I learn?</button></h3>
+        <div class="answer" id="a2"><div><p>Excel, SQL, Python and Power BI.</p></div></div>
+      </div>
+      <div class="item">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="a3">How much time does it take?</button></h3>
+        <div class="answer" id="a3"><div><p>About three hours a week.</p></div></div>
+      </div>
+      <div class="item">
+        <h3><button class="question" type="button" aria-expanded="false" aria-controls="a4">Is it free?</button></h3>
+        <div class="answer" id="a4"><div><p>Yes, joining is free.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="modal-body">
+      <button id="closeModal" type="button" aria-label="Close">×</button>
+      <h2 id="modalTitle">Join the club</h2>
+      <form id="joinForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" required autocomplete="name">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <button type="submit">Join</button>
+      </form>
+      <p id="status" role="status"></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
